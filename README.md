@@ -53,6 +53,10 @@ Les widgets sont chargés depuis leur **adresse stable** (`…/v1/`) : une évol
 
 Les réglages sont enregistrés dans le document. Ils partagent les mêmes réglages d'en-tête et de pied de page.
 
+## Relié d'emblée
+
+Les deux fichiers `.grist` arrivent **reliés** : les noms saisis dans les réunions, les points, les actions, les signalements et la météo sont reliés à leur fiche de l'annuaire par des colonnes calculées (`…_fiche`, `Participants_fiches`), une action de réunion reprend le projet de sa réunion (`Actions_reunion.Projet`), et les propositions et votants de la consultation peuvent rejoindre l'annuaire. Le texte saisi est toujours gardé. Depuis les widgets, une action de réunion se reporte dans le plan d'action du projet, une proposition retenue lance un projet, et un signalement escaladé se propose à l'ordre du jour.
+
 ## Données et droits d'accès
 
 Les votes de la page *Priorités* portent l'adresse de leur auteur, visible des propriétaires dans la table `Votes`. L'espace contient aussi les **règles d'accès** de grist-projet, qui protègent les projets restreints. Elles ne concernent que les tables de projets. L'annuaire y ajoute le rôle *gestionnaire de l'annuaire* (fiches modifiables sans être propriétaire) et empêche un visiteur anonyme de lire les personnes. Les autres tables restent accessibles à tous les membres du document. Vérifiez les règles dans *Permissions avancées* avant d'inviter l'équipe.

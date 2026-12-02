@@ -3,6 +3,9 @@
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
 
+## 2026-12-02 (espace relié d'emblée)
+- Fichiers `.grist` reliés d'emblée : colonnes de lien vers l'annuaire (`Points.Porteur_fiche`, `Actions_reunion.Responsable_fiche`, `Reunions.Animation_fiche`, `Secretariat_fiche`, `Participants_fiches`, `Excuses_fiches`, `Signalements.Responsable_fiche`, `Signale_par_fiche`, `Meteo.Saisi_par_fiche`, `Propositions.Auteur_fiche`, `Structure_fiche`, `Votants.Personne_fiche`) et `Actions_reunion.Projet`. Origine « Idée issue d'une consultation » ajoutée aux projets. Exemple : les personnes citées dans les réunions et les signalements ont maintenant leur fiche dans l'annuaire.
+
 ## 2026-11-28 (document public)
 - Sécurité : si le document est rendu public (page publique d'un outil), un visiteur sans compte ne lit plus, par l'API de Grist, les adresses des personnes, ni les actions, le journal et les documents des projets. Règles d'accès ajoutées aux deux fichiers `.grist`, en tête des règles de chaque table.
 ## 2026-11-28 (deux niveaux dans les fichiers de l'espace)
