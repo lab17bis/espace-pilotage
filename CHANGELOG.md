@@ -3,6 +3,11 @@
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
 
+## 2026-12-03 (statistiques de visite, émargement)
+- Les widgets de l'espace ont un onglet *Statistiques* : visites des pages du document, sans rien qui identifie une personne.
+- L'onglet *Émargement* d'une réunion (grist-reunion) note les présents pendant la séance ; sans table `Presences`, il propose de la créer.
+- Les fichiers `.grist` ne changent pas : les nouveautés viennent des widgets.
+
 ## 2026-12-02 (espace relié d'emblée)
 - Fichiers `.grist` reliés d'emblée : colonnes de lien vers l'annuaire (`Points.Porteur_fiche`, `Actions_reunion.Responsable_fiche`, `Reunions.Animation_fiche`, `Secretariat_fiche`, `Participants_fiches`, `Excuses_fiches`, `Signalements.Responsable_fiche`, `Signale_par_fiche`, `Meteo.Saisi_par_fiche`, `Propositions.Auteur_fiche`, `Structure_fiche`, `Votants.Personne_fiche`) et `Actions_reunion.Projet`. Origine « Idée issue d'une consultation » ajoutée aux projets. Exemple : les personnes citées dans les réunions et les signalements ont maintenant leur fiche dans l'annuaire.
 
