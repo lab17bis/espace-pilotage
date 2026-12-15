@@ -9,6 +9,7 @@ Un **espace** est un document Grist complet — tables, formules, pages, widgets
 - **Voir d'un coup d'œil** où en est l'équipe : météo du jour, problèmes signalés et escaladés, actions en retard, prochaine réunion, projets à relancer.
 - **Se réunir** avec un ordre du jour préparé par l'équipe, des notes, des décisions et un relevé d'actions.
 - **Piloter les projets** de l'équipe avec leur plan d'action et leur journal.
+- **Suivre les budgets** des projets et de leurs volets : montant alloué, dépenses prévues, engagées et payées, reste à engager, avec un détail réservé à l'équipe de chaque budget.
 - **Mesurer** avec des indicateurs à seuils d'alerte, calculés sur les données du document.
 - **Afficher** l'écran de management en grand, en mode affichage, pour le point quotidien.
 - **Prioriser ensemble** : l'équipe répartit des points entre les chantiers proposés, le classement éclaire le choix des projets.
@@ -24,6 +25,7 @@ Un **espace** est un document Grist complet — tables, formules, pages, widgets
 | **Indicateurs** | [grist-graphique](https://github.com/lab17bis/grist-graphique) | Tableau de bord d'indicateurs. Page *Éditeur des indicateurs* pour le modifier. |
 | **Projets** | [grist-projet](https://github.com/lab17bis/grist-projet) | Banque de projets, fiches projet, plans d'action, journal et règles d'accès. Tables `Projets`, `Actions`, `Journal`, `Documents`, `Personnes`, `Structures`, `Comptes`, `Parametres`. |
 | **Parties prenantes** | [grist-graphe](https://github.com/lab17bis/grist-graphe) | Graphe des projets, des structures et des personnes, reliés par les références des fiches projet (structure porteuse, porteurs, équipe, structures associées). Vue *Positions* selon les colonnes `Influence` et `Interet` des structures. |
+| **Budgets** | [grist-budget](https://github.com/lab17bis/grist-budget) | Enveloppes budgétaires rattachées aux projets et à leurs volets, lignes de dépenses et de recettes, reste à engager, niveau de communication de chaque budget. Tables `Budgets` et `Budget_lignes`, avec leurs règles d'accès. La fiche projet affiche le bloc *Budget du projet*. |
 | **Annuaire** | [grist-annuaire](https://github.com/lab17bis/grist-annuaire) | Personnes et structures du document : recherche, fiches, structures en arborescence, doublons et fusion, import CSV, archivage. Tables `Personnes`, `Structures` et `Comptes`, partagées avec les autres outils de l'espace. |
 
 ## L'installer en 2 minutes
@@ -50,6 +52,7 @@ Les widgets sont chargés depuis leur **adresse stable** (`…/v1/`) : une évol
 - **Priorités** : bouton *Nouvelle consultation*, puis onglet *Gérer* (mode de vote, points par personne, échéance, visibilité des résultats).
 - **Parties prenantes** : bouton *Réglages* du graphe (tables d'acteurs, sources de liens) ; ajoutez une table `Liens` depuis le widget pour saisir des liens à la main.
 - **Indicateurs** : page *Éditeur des indicateurs*.
+- **Budgets** : onglet *Réglages* du widget (catégories de dépenses, publication) ; les règles d'accès sont déjà installées, vérifiez-les dans *Réglages › Données*.
 
 Les réglages sont enregistrés dans le document. Ils partagent les mêmes réglages d'en-tête et de pied de page.
 
@@ -65,7 +68,7 @@ L'onglet *Émargement* d'une réunion (grist-reunion) note les présents pendant
 
 ## Données et droits d'accès
 
-Les votes de la page *Priorités* portent l'adresse de leur auteur, visible des propriétaires dans la table `Votes`. L'espace contient aussi les **règles d'accès** de grist-projet, qui protègent les projets restreints. Elles ne concernent que les tables de projets. L'annuaire y ajoute le rôle *gestionnaire de l'annuaire* (fiches modifiables sans être propriétaire) et empêche un visiteur anonyme de lire les personnes. Les autres tables restent accessibles à tous les membres du document. Vérifiez les règles dans *Permissions avancées* avant d'inviter l'équipe.
+Les votes de la page *Priorités* portent l'adresse de leur auteur, visible des propriétaires dans la table `Votes`. L'espace contient aussi les **règles d'accès** de grist-projet, qui protègent les projets restreints. Elles ne concernent que les tables de projets. L'annuaire y ajoute le rôle *gestionnaire de l'annuaire* (fiches modifiables sans être propriétaire) et empêche un visiteur anonyme de lire les personnes. Les **budgets** ont aussi leurs règles, déjà installées : le détail des dépenses et des recettes n'est lu que par l'équipe de chaque budget (gestionnaires, personne qui l'a créé, porteurs et rôle Administration du projet rattaché, responsables du volet) et par les propriétaires ; hors de l'équipe, un budget n'apparaît que s'il est communiqué, et seulement par ses montants publics. Les autres tables restent accessibles à tous les membres du document. Vérifiez les règles dans *Permissions avancées* avant d'inviter l'équipe.
 
 Les tables `Personnes` et `Structures`, quand l'espace en contient, suivent la règle commune des widgets : un widget de la famille ajouté plus tard les reprend et les complète, au lieu d'en créer d'autres.
 
@@ -79,6 +82,7 @@ Les fichiers de ce dépôt ne contiennent aucune donnée réelle. L'exemple est 
 - [grist-reunion](https://github.com/lab17bis/grist-reunion) : ordres du jour, notes, décisions, actions et comptes rendus.
 - [grist-management](https://github.com/lab17bis/grist-management) : écran de management visuel : météo d'équipe, signalements, chiffres clés.
 - [grist-consultation](https://github.com/lab17bis/grist-consultation) : consultations : boîte à idées, valorisation des réalisations, votes et suites données.
+- [grist-budget](https://github.com/lab17bis/grist-budget) : suivi budgétaire des projets et de leurs volets, détail réservé à l'équipe de chaque budget.
 - [grist-graphe](https://github.com/lab17bis/grist-graphe) : cartographie des acteurs et de leurs liens, matrice influence / intérêt.
 
 ## Autres espaces

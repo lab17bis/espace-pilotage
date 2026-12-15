@@ -3,6 +3,12 @@
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
 
+## 2026-12-15 (budgets)
+- Nouvelle page *Budgets* (grist-budget), installée par le widget lui-même : tables `Budgets` et `Budget_lignes` sous la page, et leurs règles d'accès (détail réservé à l'équipe de chaque budget, règles d'autorisation compatibles avec le refus par défaut de grist-projet). La fiche projet affiche le bloc *Budget du projet*.
+- L'exemple contient cinq budgets fictifs, rattachés aux projets et aux volets de l'exemple.
+- La page de la table `Volets` est rangée sous *Projets*.
+- Un document déjà installé : ajoutez une page avec le widget grist-budget (`https://lab17bis.github.io/grist-budget/v1/`, accès complet), cliquez sur *Créer les tables*, puis installez les règles (*Réglages › Données*). Rien d'autre n'est modifié.
+
 ## 2026-12-14 (volets des projets)
 - Fichiers `espace-pilotage.grist` et `espace-pilotage-exemple.grist` mis à jour par la migration de grist-projet : table `Volets`, colonne `Actions.Volet`, droits d'écriture par volet, visibilité « Fiche seule » et ses règles d'accès. L'exemple contient trois volets fictifs. Aucune donnée retirée ni renommée. Un document déjà installé se met à jour depuis le bandeau du widget projet.
 
