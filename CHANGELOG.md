@@ -3,6 +3,9 @@
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
 
+## 2026-12-15 (pages éditeur)
+- Fichiers `.grist` : les pages qui ouvrent un widget en mode éditeur s'appellent désormais « Éditeur … » (par exemple *Éditeur de l'annuaire*), comme les pages *Éditeur des indicateurs* ou *Éditeur des ressources*. Les pages de lecture (catalogue, tableau de bord) gardent leur nom. Seul le nom des pages change : un document déjà installé n'est pas touché.
+
 ## 2026-12-15 (budgets)
 - Nouvelle page *Budgets* (grist-budget), installée par le widget lui-même : tables `Budgets` et `Budget_lignes` sous la page, et leurs règles d'accès (détail réservé à l'équipe de chaque budget, règles d'autorisation compatibles avec le refus par défaut de grist-projet). La fiche projet affiche le bloc *Budget du projet*.
 - L'exemple contient cinq budgets fictifs, rattachés aux projets et aux volets de l'exemple.
